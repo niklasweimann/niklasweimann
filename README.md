@@ -1,17 +1,25 @@
 <h1 align="center">Hi 👋, I'm Niklas</h1>
-<h3 align="center">A passionate backend developer from Germany.</h3>
+<h3 align="center">DevOps Engineer from Germany – Kubernetes, Cloud & Security</h3>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=niklasweimann" alt="niklasweimann" /> </p>
 
-- 📫 How to reach me **niklas@weimann.io**
+I work at **[LapID Service GmbH](https://www.lapid.de/)**, where I deal with:
 
-- 👨‍💻 Currently working at **[LapID Service GmbH](https://www.lapid.de/)**
+- Cloud migration with Infrastructure as Code
+- CI/CD pipelines with security testing
+- Running Kubernetes in production
 
-- 💬 Ask me about **anything** [@niklasweimann](https://mastodon.social/@niklasweimann) on [Mastodon.social](https://mastodon.social/@niklasweimann)
+### Tech I work with
 
-<div style="float:left; width: 70%">
-  <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=niklasweimann&show_icons=true" alt="niklasweimann" /></p>
-</div>
-<!--<div style="float: right; width: 30%">
-  <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niklasweimann&layout=compact&hide=html" alt="niklasweimann" /></p>
-</div>
--->
+<p>
+  <img src="https://skillicons.dev/icons?i=kubernetes,argocd,terraform,docker,cs,py" alt="Kubernetes, ArgoCD, Terraform, Docker, C#, Python" />
+</p>
+
+### Find me
+
+- 🌐 [weimann.io](https://weimann.io)
+- 📫 niklas@weimann.io
+- 💬 [Mastodon](https://mastodon.social/@niklasweimann)
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=niklasweimann&show_icons=true&theme=github_dark" alt="niklasweimann" />
+</p>
