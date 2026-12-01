@@ -11,7 +11,7 @@ I work at **[LapID Service GmbH](https://www.lapid.de/)**, where I deal with:
 ### Tech I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=kubernetes,argocd,terraform,docker,cs,py" alt="Kubernetes, ArgoCD, Terraform, Docker, C#, Python" />
+  <img src="https://skillicons.dev/icons?i=kubernetes,terraform,docker,grafana,prometheus,nginx,cs,py" alt="Kubernetes, Terraform, Docker, Grafana, Prometheus, nginx, C#, Python" />
 </p>
 
 ### Find me
@@ -21,5 +21,5 @@ I work at **[LapID Service GmbH](https://www.lapid.de/)**, where I deal with:
 - 💬 [Mastodon](https://mastodon.social/@niklasweimann)
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=niklasweimann&show_icons=true&theme=github_dark" alt="niklasweimann" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=niklasweimann&show_icons=true&theme=github_dark" alt="niklasweimann" />
 </p>
